@@ -23,7 +23,7 @@ public static void main(String[] args) {
     System.out.println("double :"+d);
     System.out.println("char :"+c);
     System.out.println("string :"+str);
-
+   
     
 
     
